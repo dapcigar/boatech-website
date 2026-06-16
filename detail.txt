@@ -1,0 +1,391 @@
+Build a world-class, modern, responsive corporate website for BOA TECH LIMITED, a UK-based technology company.
+
+
+Headings:
+
+Bold
+Modern
+Large typography
+Logo
+
+Use the uploaded BOA TECH LIMITED logo.
+
+Requirements:
+
+Place logo in navbar
+Animated logo reveal on page load
+Use logo in footer
+Create favicon from logo
+Use logo watermark subtly in hero background
+3D Effects and Animations
+
+Use:
+
+Three.js
+
+Create:
+
+Hero Animation
+
+Floating 3D technology sphere made of particles.
+
+Features:
+
+Rotating network nodes
+Connected lines
+Mouse interaction
+Dynamic lighting
+Responsive
+Additional 3D Elements
+
+Create floating:
+
+Cubes
+Circuit boards
+Digital particles
+Tech rings
+
+These should move slowly in the background.
+
+GSAP Animations
+
+Use GSAP for:
+
+Hero text reveal
+Scroll animations
+Card hover effects
+Service section animations
+Statistics counters
+Timeline animations
+Framer Motion
+
+Use:
+
+Smooth transitions
+Page load effects
+Hover interactions
+Website Structure
+1. Navigation
+
+Sticky transparent navbar
+
+Items:
+
+Home
+About
+Services
+Solutions
+Industries
+Why BOA TECH
+Contact
+
+CTA Button:
+
+"Book Consultation"
+
+Navbar changes background on scroll.
+
+2. Hero Section
+
+Full viewport height.
+
+Background:
+
+Animated gradient
+3D particle sphere
+
+Content:
+
+Headline:
+
+Transforming Businesses Through Innovative Technology
+
+Subheadline:
+
+BOA TECH LIMITED delivers cutting-edge digital solutions, software development, cloud infrastructure, cybersecurity, AI, and business transformation services that help organisations thrive in the digital age.
+
+Buttons:
+
+Get Started
+Explore Services
+
+Right side:
+
+3D interactive technology visualization.
+
+3. Trusted Technologies Section
+
+Animated logos:
+
+Microsoft
+AWS
+Google Cloud
+Azure
+Laravel
+React
+React Native
+Node.js
+Docker
+Kubernetes
+MySQL
+PostgreSQL
+
+Infinite scrolling marquee.
+
+4. About BOA TECH
+
+Two-column layout.
+
+Include:
+
+Who We Are
+
+BOA TECH LIMITED is a technology consultancy and software development company helping businesses accelerate digital transformation through innovative solutions, cloud technologies, artificial intelligence, cybersecurity, and enterprise software development.
+
+Animated statistics:
+
+100+ Projects
+50+ Clients
+99% Satisfaction
+24/7 Support
+5. Services Section
+
+Modern glassmorphism cards.
+
+Each card has:
+
+Icon
+Animation
+Hover effect
+
+Services:
+
+Custom Software Development
+
+Enterprise-grade web and mobile applications.
+
+Cloud Solutions
+
+AWS, Azure and hybrid cloud deployments.
+
+Cybersecurity
+
+Threat protection and compliance solutions.
+
+Artificial Intelligence
+
+AI-powered business automation and analytics.
+
+IT Consultancy
+
+Technology strategy and digital transformation.
+
+Managed IT Services
+
+Infrastructure monitoring and support.
+
+6. Solutions Section
+
+Large animated cards.
+
+Solutions:
+
+Digital Transformation
+SaaS Development
+Mobile App Development
+Enterprise Platforms
+Data Analytics
+Business Process Automation
+
+Each card includes animated illustrations.
+
+7. Industries We Serve
+
+Interactive grid.
+
+Industries:
+
+Healthcare
+Finance
+Retail
+Education
+Logistics
+Government
+Manufacturing
+Hospitality
+
+Hover reveals detailed information.
+
+8. Why Choose BOA TECH
+
+Premium feature section.
+
+Cards:
+
+Innovation First
+Security Focused
+Agile Delivery
+Scalable Solutions
+Expert Team
+UK-Based Support
+
+Animated reveal on scroll.
+
+9. Process Timeline
+
+Interactive timeline.
+
+Steps:
+
+Discovery
+Strategy
+Design
+Development
+Testing
+Deployment
+Support
+
+Use GSAP scroll-trigger animation.
+
+10. Testimonials
+
+Modern slider.
+
+Include realistic testimonial placeholders.
+
+Cards:
+
+Client image
+Name
+Company
+Review
+
+Auto-play carousel.
+
+11. Contact Section
+
+Split layout.
+
+Left:
+
+Contact details
+
+Company:
+BOA TECH LIMITED
+
+Email:
+info@boatech.co.uk
+
+Phone:
++44 (0)20 XXXX XXXX
+
+Location:
+London, United Kingdom
+
+Right:
+
+Contact Form
+
+Fields:
+
+Name
+Company
+Email
+Phone
+Message
+
+Validation included.
+
+12. Footer
+
+Include:
+
+Logo
+
+Quick Links
+
+Services
+
+Social Links
+
+Newsletter Signup
+
+Copyright
+
+© BOA TECH LIMITED. All Rights Reserved.
+
+Technical Requirements
+
+Use:
+
+Next.js 15
+React 19
+TypeScript
+Tailwind CSS
+Framer Motion
+GSAP
+Three.js
+React Three Fiber
+React Three Drei
+Lucide Icons
+
+SEO Optimised
+
+Include:
+
+Open Graph tags
+Structured Data
+Sitemap
+Robots.txt
+Meta descriptions
+Images
+
+Use premium royalty-free technology images.
+
+Suggested image categories:
+
+Hero
+Modern technology office
+AI visualization
+Digital innovation
+Services
+Software developers
+Cloud infrastructure
+Cybersecurity monitoring
+AI analytics dashboard
+Industries
+Healthcare technology
+Financial technology
+Smart logistics
+Manufacturing automation
+
+Images must:
+
+Be responsive
+Optimized
+Lazy-loaded
+Have subtle parallax effects
+Performance
+
+Target:
+
+Lighthouse 95+
+Fully responsive
+Mobile optimized
+SEO optimized
+Accessibility score 95+
+Deliverables
+
+Generate:
+
+Complete Next.js project
+All pages
+Components
+Tailwind configuration
+Three.js components
+GSAP animations
+Responsive layouts
+SEO implementation
+Contact form functionality
+Deployment-ready code
+The final result should look like a premium £50,000+ enterprise technology company website and be visually comparable to Stripe, Linear, Framer, Vercel, and Apple websites.
